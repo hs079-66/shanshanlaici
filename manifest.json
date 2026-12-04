@@ -1,1 +1,1 @@
-{"version":"2026-12-04","build":2026120402,"file":"bundles/2026120402.zip","note":"修复bundle误含备份导致体积过大，奶蛙彩蛋"}
+{"version":"2026-12-05","build":2026120501,"file":"bundles/2026120501.zip","checksum":"3060606e800763fc53be2840a7b81b45edd5a12a80b276a303792e65af6f870a","note":"修复手动下载缺少checksum被插件拒绝的问题，含奶蛙彩蛋"}
